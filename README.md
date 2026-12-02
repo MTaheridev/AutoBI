@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/assets/autobi-hero.jpg" alt="AutoBI — AI-powered business intelligence" width="920"/>
+  <img src="docs/assets/hero-image.jpg" alt="AutoBI — AI-powered business intelligence" width="920"/>
 </p>
 
 <p align="center">
